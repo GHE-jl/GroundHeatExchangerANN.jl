@@ -31,4 +31,5 @@ makedocs(;
 deploydocs(;
     repo = "github.com/GHE-jl/GroundHeatExchangerANN.jl",
     devbranch = "main",
+    versions = nothing,
 )

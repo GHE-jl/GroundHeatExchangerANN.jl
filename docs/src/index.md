@@ -1,5 +1,7 @@
 # GroundHeatExchangerANN.jl
 
+These docs follow the latest release on main.
+
 *Short-term g-functions of ground heat exchangers from artificial neural networks, in pure
 Julia.*
 
